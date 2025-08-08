@@ -1,0 +1,39 @@
+[
+  {
+    "id": "bajaj",
+    "name": "Bajaj Finance",
+    "payment_url": "https://www.bajajfinserv.in/loan-repayment",
+    "note": "Bajaj Finserv repayment portal"
+  },
+  {
+    "id": "hdfc",
+    "name": "HDFC Bank",
+    "payment_url": "https://www.billdesk.com/pgidsk/pgmerc/hdfcemi/HDFCEMIDetails.jsp",
+    "note": "HDFC BillDesk EMI page"
+  },
+  {
+    "id": "muthoot",
+    "name": "Muthoot Finance",
+    "payment_url": "https://online.muthootfinance.com/quickpay?loan={loan}",
+    "note": "Muthoot quickpay (supports loan param)",
+    "gateway": "razorpay"
+  },
+  {
+    "id": "lic",
+    "name": "LIC Housing Finance",
+    "payment_url": "https://online.lichousing.com/",
+    "note": "LIC HFL portal"
+  },
+  {
+    "id": "aditya",
+    "name": "Aditya Birla Capital",
+    "payment_url": "https://www.adityabirlacapital.com/",
+    "note": "Aditya Birla Capital payments"
+  },
+  {
+    "id": "shriram",
+    "name": "Shriram Finance",
+    "payment_url": "https://www.shriram.com/",
+    "note": "Shriram Finance portal"
+  }
+]
